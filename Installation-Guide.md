@@ -6,11 +6,11 @@
 
 via HTTPS
 
-    git clone https://github.com/ngohoangyell/ROUND-1-TEST-TOPIC.git
+    git clone https://github.com/ngohoangyell/to-do-task-mvc-python.git
 
 or via SSH
 
-    git clone git@github.com:ngohoangyell/ROUND-1-TEST-TOPIC.git
+    git clone git@github.com:ngohoangyell/to-do-task-mvc-python.git
 
 ### 3 Install dependencies
 This project is the result of my hard research on python for many years, so all the complex modules were coded by me without any additional dependencies.
